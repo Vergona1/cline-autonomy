@@ -1,0 +1,23 @@
+{
+  "name": "cline-autonomy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local completion supervisor and asynchronous isolated Cline workers",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "mcp": "node src/mcp.mjs",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "check": "node scripts/check.mjs",
+    "doctor": "node src/cli.mjs doctor",
+    "stack:install": "node mcp-stack/install.mjs",
+    "stack:verify": "node mcp-stack/verify.mjs",
+    "install:cline": "npm install --no-audit --no-fund --save-optional @cline/cli-windows-x64@3.0.68"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "zod": "4.1.5"
+  },
+  "optionalDependencies": { "@cline/cli-windows-x64": "3.0.68" }
+}

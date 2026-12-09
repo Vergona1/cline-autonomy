@@ -1,0 +1,18 @@
+{
+  "stateDirectory": ".autonomy",
+  "connection": { "source": "cline", "settingsDirectory": "C:\\Users\\<you>\\.cline\\data\\settings", "mode": "act" },
+  "limits": {
+    "maxParallel": 10,
+    "maxTurnsPerTask": 12,
+    "maxTaskAttempts": 2,
+    "maxNoProgressTurns": 3,
+    "maxRuntimeMinutes": 240,
+    "agentTimeoutSeconds": 1800,
+    "checkTimeoutSeconds": 300,
+    "maxReportedCostUsd": 30
+  },
+  "autoApprove": true,
+  "requireIndependentReview": true,
+  "allowedWorkspaceRoots": [],
+  "agentExecutable": null
+}

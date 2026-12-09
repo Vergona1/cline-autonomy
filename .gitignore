@@ -1,0 +1,18 @@
+node_modules/
+.autonomy/
+*.log
+*.backup-*
+mcp-stack/vendor/
+mcp-stack/python-tools/
+mcp-stack/uv-data/
+mcp-stack/browsers/
+mcp-stack/reports/
+mcp-stack/artifacts/
+
+# Local configuration: copy config.example.json to config.json
+config.json
+
+# Local tool state and caches
+.serena/
+mcp-stack/.playwright-mcp/
+mcp-stack/installation.json

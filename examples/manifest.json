@@ -1,0 +1,33 @@
+{
+  "requirements": [
+    { "id": "R1", "description": "Implement the complete feature described in the original request, including existing behavior compatibility and meaningful regression coverage." },
+    { "id": "R2", "description": "Integrate and verify the feature, including required documentation and edge/error states." }
+  ],
+  "tasks": [
+    {
+      "id": "implementation",
+      "title": "Implement and test the full feature",
+      "instructions": "Read project instructions and existing architecture. Implement the entire original feature request and its regression tests; preserve unrelated behavior. Install project dependencies in this worktree as needed. Do not stop after scaffolding or architecture.",
+      "dependsOn": [],
+      "requirementIds": ["R1"],
+      "writes": ["."],
+      "resources": [],
+      "checks": [{ "id": "regression", "command": "npm test", "cwd": "." }]
+    },
+    {
+      "id": "integration",
+      "title": "Verify integration and documentation",
+      "instructions": "Verify the implemented feature against the original request, repair integration/edge/error states, and update required documentation. For web UI use the real application and browser/test tooling where available. Install dependencies in this worktree as needed.",
+      "dependsOn": ["implementation"],
+      "requirementIds": ["R2"],
+      "writes": ["."],
+      "resources": [],
+      "checks": [{ "id": "build", "command": "npm run build", "cwd": "." }]
+    }
+  ],
+  "staffing": { "workers": 1, "reason": "This whole-repository example serializes implementation and integration." },
+  "checks": [
+    { "id": "regression", "command": "npm test", "cwd": "." },
+    { "id": "build", "command": "npm run build", "cwd": "." }
+  ]
+}

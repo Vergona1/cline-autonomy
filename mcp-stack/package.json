@@ -1,0 +1,12 @@
+{
+  "name": "cline-development-mcp-stack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pinned development MCP servers for Cline; isolated from the autonomy runtime",
+  "dependencies": {
+    "@playwright/mcp": "0.0.83",
+    "chrome-devtools-mcp": "1.10.1",
+    "shadcn": "4.21.3"
+  }
+}
